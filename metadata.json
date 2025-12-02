@@ -1,0 +1,5 @@
+{
+  "name": "Client-Side Image Optimizer",
+  "description": "A modern React application that allows users to upload, optimize, and compress JPG/PNG images directly in the browser using the Canvas API. Features include quality adjustments, format conversion, and real-time previews of file size savings.",
+  "requestFramePermissions": []
+}

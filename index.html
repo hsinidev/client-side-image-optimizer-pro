@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Doodax | Free Unlimited Image Compressor & Optimizer (Client-Side)</title>
+    <meta
+      name="description"
+      content="Doodax is the #1 secure client-side image optimizer. Compress JPG, PNG, and WebP images locally in your browser. No server uploads, 100% privacy, instant results."
+    />
+    <meta name="keywords" content="image optimizer, compress jpg online, png compressor, client-side image tool, reduce image size, core web vitals lcp, seo image optimization, privacy focused image tool, doodax" />
+    <meta name="author" content="HSINI MOHAMED" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://doodax.com/" />
+    <meta property="og:title" content="Doodax | Secure Client-Side Image Optimizer" />
+    <meta property="og:description" content="Compress unlimited images directly in your browser without uploading to any server. Secure, fast, and free forever." />
+    <meta property="og:image" content="https://doodax.com/og-image.jpg" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://doodax.com/" />
+    <meta property="twitter:title" content="Doodax | Secure Client-Side Image Optimizer" />
+    <meta property="twitter:description" content="Compress unlimited images directly in your browser without uploading to any server. Secure, fast, and free forever." />
+    <meta property="twitter:image" content="https://doodax.com/og-image.jpg" />
+
+    <link rel="canonical" href="https://doodax.com/" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/@tailwindcss/typography@0.5.x/dist/typography.min.js"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              galaxy: {
+                900: '#0b001a',
+                800: '#1a0b2e',
+                400: '#a855f7',
+              }
+            },
+            animation: {
+              'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'float': 'float 20s ease-in-out infinite',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-20px)' },
+              }
+            }
+          }
+        },
+        plugins: [
+          function({ addVariant }) {
+             addVariant('prose', '.prose'); 
+          }
+        ]
+      }
+    </script>
+
+    <!-- Detailed Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Doodax",
+          "url": "https://doodax.com/",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://doodax.com/?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "name": "Doodax Image Optimizer",
+          "applicationCategory": "MultimediaApplication",
+          "operatingSystem": "Any",
+          "url": "https://doodax.com/",
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          "featureList": "Client-side compression, Privacy-first processing, JPG/PNG support, No file limits"
+        },
+        {
+          "@type": "Article",
+          "headline": "The Ultimate Guide to Private Client-Side Image Optimization",
+          "description": "Learn how to optimize web images for SEO and Core Web Vitals without compromising privacy.",
+          "author": {
+            "@type": "Person",
+            "name": "HSINI MOHAMED",
+            "url": "https://github.com/hsinidev"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Doodax",
+            "url": "https://doodax.com",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://doodax.com/favicon.svg"
+            }
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Is Doodax completely free?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes, Doodax is 100% free with no hidden costs or usage limits."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Are my images uploaded to a server?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Doodax uses advanced browser technology (WebAssembly and Canvas) to process images entirely on your device. Your photos never leave your computer."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

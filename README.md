@@ -1,20 +1,22 @@
 <div align="center">
-# 🚀 Client Side Image Optimizer Pro
-### *Modern, High-Performance JavaScript Solution & Developer Suite*
 
-<p align="center">
-  [![Architect](https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white)](https://hsini.dev)
-  [![Portfolio](https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hsini.dev)
-  [![Language](https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge)](https://github.com/hsinidev)
-  [![Framework](https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge)](https://github.com/hsinidev)
-  [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
-</p>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=180&section=header&text=Client%20Side%20Image%20Optimi&fontSize=42&fontColor=fff&animation=fadeIn&fontAlignY=38" width="100%" style="max-width: 100%; border-radius: 12px; margin-bottom: 20px;" alt="Client Side Image Optimizer Pro Header Banner" />
 
-<img src="public/favicon.svg" width="60" alt="Doodax Logo">
+  <h1>🚀 Client Side Image Optimizer Pro</h1>
+  <p><em>Modern, High-Performance JavaScript Solution & Developer Suite</em></p>
+
+  <p align="center">
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Architect-Hsini%20Mohamed-0055ff?style=for-the-badge&logo=github&logoColor=white" alt="Architect: Hsini Mohamed" /></a>
+    <a href="https://hsini.dev"><img src="https://img.shields.io/badge/Portfolio-hsini.dev-00c853?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio: hsini.dev" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Language-TypeScript-3178C6?style=for-the-badge" alt="Language: TypeScript" /></a>
+    <a href="https://github.com/hsinidev"><img src="https://img.shields.io/badge/Framework-JavaScript-6366f1?style=for-the-badge" alt="Framework: JavaScript" /></a>
+    <a href="https://github.com/hsinidev/client-side-image-optimizer-pro"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT" /></a>
+  </p>
 
 </div>
 
 ---
+
 ## 🌟 Executive Overview
 
 **Client Side Image Optimizer Pro** is a production-grade **TypeScript** platform engineered for high reliability, clean architectural separation, and frictionless developer workflow.
@@ -27,6 +29,7 @@
 - **Production Ready**: Built-in error resilience, validation, and structured logging.
 
 ---
+
 ## 🏗️ Architecture & Technology Stack
 
 - **Primary Language**: `TypeScript`
@@ -34,103 +37,6 @@
 - **Design Pattern**: Modular Clean Architecture / Domain-Driven Design
 - **License**: MIT Open Source Attribution
 
-## 📖 Deep-Dive Technical Documentation
-
-# 🌌 Doodax Image Optimizer
-
-**The Ultimate Privacy-First Client-Side Image Compression Tool**
-
-
----
-
-## 🚀 **[LIVE DEMO: doodax.com](https://doodax.com)** 🚀
-
-> **Click the link above to open Doodax in a new tab!**
-
----
-
-## 📖 About The Project
-
-**Doodax** is a high-performance web application designed to solve the conflict between web performance and user privacy. Traditional image optimizers require users to upload files to a remote server, creating data privacy risks and consuming bandwidth.
-
-Doodax solves this by moving the entire compression engine to the **client-side**. Using the HTML5 Canvas API and advanced JavaScript algorithms, Doodax compresses JPG and PNG images directly within the user's browser memory.
-
-### 🌟 Key Features
-
-*   **🔒 Zero Server Uploads:** Images never leave the user's device.
-*   **🌌 Immersive UI:** Features a fully animated, multi-colored nebula background.
-*   **⚡ Instant Feedback:** Real-time side-by-side comparison of quality vs size.
-*   **📉 Smart Compression:** Advanced algorithms to reduce file size by up to 90%.
-*   **📱 Responsive:** Perfectly optimized for all device sizes.
-*   **🔍 SEO Ready:** Built-in Schema.org JSON-LD and semantic HTML structure.
-
----
-
-## 🛠️ Project Structure
-
-```bash
-/
-├── public/
-│   ├── favicon.svg          # Brand Iconography
-│   ├── robots.txt           # Search Engine Directives
-│   └── sitemap.xml          # Site Index
-├── src/
-│   ├── components/
-│   │   ├── ImageOptimizerTool.tsx  # Core Compression Engine (Canvas API)
-│   │   ├── SeoArticle.tsx          # SEO Content Module with Toggle
-│   │   └── ThemeLayout.tsx         # Global Galaxy Theme & Modal System
-│   ├── App.tsx              # Main Entry Point
-│   └── index.tsx            # DOM Rendering & Imports
-├── package.json             # Dependencies
-└── README.md                # Documentation
-```
-
----
-
-## 🔧 Installation & Setup
-
-1.  **Clone the repository:**
-    ```bash
-    git clone https://github.com/hsinidev/react-image-optimizer.git
-    cd react-image-optimizer
-    ```
-
-2.  **Install Dependencies:**
-    ```bash
-    npm install
-    ```
-
-3.  **Start Development Server:**
-    ```bash
-    npm run dev
-    ```
-
-4.  **Build for Production:**
-    ```bash
-    npm run build
-    ```
-
----
-
-
-
----
-
-
-**HSINI MOHAMED**
-
-*   Website: [doodax.com](https://doodax.com)
-*   GitHub: [@hsinidev](https://github.com/hsinidev)
-*   Email: [hsini.web@gmail.com](mailto:hsini.web@gmail.com)
-
----
-
-<div align="center">
-  <img src="public/favicon.svg" width="60" alt="Doodax Logo">
-  <p><i>Make the web faster, one image at a time.</i></p>
-</div>
-
----
 ## 🚀 Quick Start & Installation
 
 ### 1. Clone the Repository
